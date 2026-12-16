@@ -3,7 +3,7 @@
 // Define as restrições para que um número permaneça dentro de um intervalo. 
 // Altere o valor abaixo, para 180 e 4 para verificar a funcionalidade.
 // Toda alteração do valor deve ser executado o upload
-int sensVal = 50;  
+int sensVal = 70;  
 
 void setup() {
   Serial.begin(9600);
